@@ -61,15 +61,15 @@ fun OneClickPipelineScreen(backendBaseUrl: String) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
 
-    var script by remember {
+        var script by remember {
         mutableStateOf(
-            "ఒక చిన్న ఆలోచన జీవితాన్ని మార్చేస్తుంది.
-" +
-                "అన్నయ్య తన చెల్లెలి కోసం 100 రోజులు డబ్బులు దాచాడు.
-" +
+            "ఒక చిన్న ఆలోచన జీవితాన్ని మార్చేస్తుంది.\n" +
+                "అన్నయ్య తన చెల్లెలి కోసం 100 రోజులు డబ్బులు దాచాడు.\n" +
                 "పుట్టినరోజు నాడు ఆ బహుమతి చూసి చెల్లెలి కళ్లలో ఆనందం నిండింది."
         )
-    }
+        }
+        
+    
     var language by remember { mutableStateOf(VideoLanguage.TELUGU) }
     var voiceGender by remember { mutableStateOf("Female") }
     var resolution by remember { mutableStateOf("1080x1920") }
